@@ -1,1 +1,1 @@
-A note that runs no CI.
+A second note that runs no CI.
