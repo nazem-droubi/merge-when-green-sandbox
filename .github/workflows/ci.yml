@@ -1,0 +1,14 @@
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  required-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pass only when status.txt says green
+        run: |
+          cat status.txt
+          grep -qx green status.txt
