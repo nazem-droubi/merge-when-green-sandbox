@@ -1,14 +1,12 @@
 name: ci
 on:
-  push:
   pull_request:
-  workflow_dispatch:
+  push:
+    branches: [main]
 jobs:
   required-check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Pass only when status.txt says green
-        run: |
-          cat status.txt
-          grep -qx green status.txt
+      - name: Slow check
+        run: sleep 45 && grep -qx green status.txt
