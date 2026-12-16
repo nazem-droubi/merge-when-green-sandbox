@@ -1,1 +1,1 @@
-Happy path merge_pr proof at e3ea7f4b4150 (2026-12-16T18:04:13.865Z)
+Review gate proof 1797444420679
